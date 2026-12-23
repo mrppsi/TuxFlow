@@ -3,7 +3,6 @@
 
 TuxFlow es una aplicacion web sencilla para cargar archivos CSV o XLSX, limpiar datos basicos, calcular estadisticas descriptivas y guardar el resultado en SQL SV
 
-El proyecto esta pensado como portafolio para perfiles junior de Data Analyst o BI Analyst. Prioriza funcionalidad, claridad y ejecucion local sin sobreingenieria.
 
 ## Stack
 
